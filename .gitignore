@@ -5,3 +5,5 @@ tools/raw/
 tools/removebg
 tools/sheet
 .DS_Store
+node_modules/
+.netlify/

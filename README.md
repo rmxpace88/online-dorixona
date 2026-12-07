@@ -34,3 +34,12 @@ Fon olib tashlovchi dasturni kompilyatsiya qilish (macOS):
 ```bash
 swiftc -O tools/removebg.swift -o tools/removebg
 ```
+
+## Netlify'ga joylash
+Netlify'da `server.py` ishlamaydi. U yerda backend `netlify/functions/` papkasidagi funksiyalar bilan ishlaydi, buyurtmalar esa Netlify Blobs omborida saqlanadi.
+
+1. app.netlify.com → **Add new site → Import an existing project → GitHub** → `online-dorixona` reposini tanlang (sozlamalar `netlify.toml` dan avtomatik olinadi) → **Deploy**.
+2. **Site configuration → Environment variables** bo'limiga qo'shing: `BOT_TOKEN`, `ADMIN_PASSWORD`, `ADMIN_CHAT_IDS` (masalan `8154578144`). Keyin **Deploys → Trigger deploy**.
+3. Botni saytga ulash uchun brauzerda bir marta oching: `https://SAYTINGIZ.netlify.app/api/telegram?setup=ADMIN_PASSWORD`
+
+Webhook o'rnatilgach, lokal `server.py` botni avtomatik ishlatmaydi (Telegram bot faqat bitta joyda ishlay oladi).

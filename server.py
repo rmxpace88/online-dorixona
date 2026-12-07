@@ -290,7 +290,10 @@ def bot_polling():
     if me and me.get("ok"):
         BOT_USERNAME = me["result"]["username"]
         print(f"[telegram] Bot ulandi: @{BOT_USERNAME}")
-    tg("deleteWebhook")
+    info = tg("getWebhookInfo") or {}
+    if info.get("result", {}).get("url"):
+        print(f"[telegram] Webhook o'rnatilgan ({info['result']['url']}): bot Netlify'da ishlaydi, lokal polling o'chiq.")
+        return
     offset = 0
     while True:
         res = tg("getUpdates", {"offset": offset, "timeout": 30,
