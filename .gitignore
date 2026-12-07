@@ -1,0 +1,7 @@
+.env
+data/
+__pycache__/
+tools/raw/
+tools/removebg
+tools/sheet
+.DS_Store

@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shifo+ — Premium onlayn dorixona</title>
+<meta name="description" content="Shifo+ onlayn dorixona: dori-darmonlar, vitaminlar va tibbiy jihozlar. Yosh va jins bo'yicha tanlang, tez yetkazib berish.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='9' fill='%230c3b2e'/><path d='M13 7h6v6h6v6h-6v6h-6v-6H7v-6h6z' fill='%23d4b26a'/></svg>">
+</head>
+<body>
+
+<!-- Top bar -->
+<div class="topbar">
+  <div class="container topbar-in">
+    <span>🚚 150 000 so'mdan yuqori buyurtmalarga <b>bepul yetkazish</b></span>
+    <span class="hide-sm">🕘 24/7 ishlaymiz &nbsp;·&nbsp; 📞 +998 71 200-00-00</span>
+  </div>
+</div>
+
+<!-- Header -->
+<header class="header" id="header">
+  <div class="container header-in">
+    <a href="#" class="logo">
+      <span class="logo-mark"><svg viewBox="0 0 32 32"><path d="M13 7h6v6h6v6h-6v6h-6v-6H7v-6h6z"/></svg></span>
+      <span class="logo-text">Shifo<em>+</em><small>premium dorixona</small></span>
+    </a>
+
+    <div class="search">
+      <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="searchInput" type="search" placeholder="Dori, vitamin yoki belgini qidiring…" autocomplete="off">
+      <div class="search-drop" id="searchDrop"></div>
+    </div>
+
+    <nav class="header-actions">
+      <button class="icon-btn" id="trackBtn" title="Buyurtmani kuzatish">
+        <svg viewBox="0 0 24 24"><path d="M3 7h11v10H3zM14 10h4l3 3v4h-7z"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>
+      </button>
+      <button class="icon-btn" id="favBtn" title="Sevimlilar">
+        <svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>
+        <span class="badge" id="favCount">0</span>
+      </button>
+      <button class="icon-btn cart-btn" id="cartBtn" title="Savat">
+        <svg viewBox="0 0 24 24"><path d="M4 5h2l2 11h10l2-8H7"/><circle cx="9" cy="20" r="1.5"/><circle cx="17" cy="20" r="1.5"/></svg>
+        <span class="badge" id="cartCount">0</span>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="container hero-in">
+    <div class="hero-text">
+      <span class="eyebrow">Litsenziyalangan dorixona · 2026</span>
+      <h1>Oilangiz salomatligi —<br><em>premium g'amxo'rlik</em> bilan</h1>
+      <p>Chaqaloqdan tortib keksalargacha — har bir yosh va ehtiyojga mos dori-darmonlar. Sertifikatlangan mahsulotlar, farmatsevt maslahati va 60 daqiqada yetkazish.</p>
+      <div class="hero-cta">
+        <a href="#catalog" class="btn btn-gold">Katalogga o'tish</a>
+        <a href="#rx" class="btn btn-ghost">🧾 Retsept yuborish</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>38+</b><span>mahsulot</span></div>
+        <div><b>60 daq</b><span>yetkazish</span></div>
+        <div><b>24/7</b><span>farmatsevt</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="orb"></div>
+      <div class="hero-card c1"><span>💊</span><div><b>Original dorilar</b><small>Sertifikat bilan</small></div></div>
+      <div class="hero-card c2"><span>👩‍⚕️</span><div><b>Bepul maslahat</b><small>Farmatsevt 24/7</small></div></div>
+      <div class="hero-card c3"><span>🚚</span><div><b>Tez yetkazish</b><small>Toshkent bo'ylab</small></div></div>
+      <div class="hero-cross"><svg viewBox="0 0 32 32"><path d="M13 7h6v6h6v6h-6v6h-6v-6H7v-6h6z"/></svg></div>
+    </div>
+  </div>
+</section>
+
+<!-- Age categories -->
+<section class="section" id="ages">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Yosh bo'yicha</span>
+      <h2>Kim uchun qidiryapsiz?</h2>
+    </div>
+    <div class="age-grid" id="ageGrid"></div>
+
+    <div class="gender-row">
+      <button class="gender-card" data-gender="female">
+        <span class="g-ico">♀</span>
+        <div><b>Ayollar uchun</b><small>Vitaminlar, gigiyena, homiladorlik</small></div>
+        <span class="arrow">→</span>
+      </button>
+      <button class="gender-card male" data-gender="male">
+        <span class="g-ico">♂</span>
+        <div><b>Erkaklar uchun</b><small>Energiya, prostata, parvarish</small></div>
+        <span class="arrow">→</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- Catalog -->
+<section class="section catalog-sec" id="catalog">
+  <div class="container">
+    <div class="section-head row">
+      <div>
+        <span class="eyebrow">Katalog</span>
+        <h2>Dori-darmonlar</h2>
+      </div>
+      <div class="sort-wrap">
+        <button class="btn btn-outline filter-toggle" id="filterToggle">⚙︎ Filtrlar</button>
+        <select id="sortSelect">
+          <option value="pop">Ommabop</option>
+          <option value="cheap">Avval arzon</option>
+          <option value="exp">Avval qimmat</option>
+          <option value="sale">Chegirmadagilar</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="cat-chips" id="catChips"></div>
+
+    <div class="catalog">
+      <aside class="filters" id="filters">
+        <div class="filters-head"><b>Filtrlar</b><button class="link" id="resetFilters">Tozalash</button></div>
+        <div class="f-group">
+          <h4>Yosh guruhi</h4>
+          <div id="fAges"></div>
+        </div>
+        <div class="f-group">
+          <h4>Kim uchun</h4>
+          <label class="radio"><input type="radio" name="gender" value="any" checked><span>Barchasi</span></label>
+          <label class="radio"><input type="radio" name="gender" value="female"><span>♀ Ayollar</span></label>
+          <label class="radio"><input type="radio" name="gender" value="male"><span>♂ Erkaklar</span></label>
+        </div>
+        <div class="f-group">
+          <h4>Narx (so'm)</h4>
+          <div class="price-row">
+            <input type="number" id="pMin" placeholder="dan" min="0">
+            <input type="number" id="pMax" placeholder="gacha" min="0">
+          </div>
+        </div>
+        <div class="f-group">
+          <label class="switch"><input type="checkbox" id="fNoRx"><span></span>Faqat retseptsiz</label>
+          <label class="switch"><input type="checkbox" id="fStock"><span></span>Faqat mavjudlari</label>
+          <label class="switch"><input type="checkbox" id="fSale"><span></span>Chegirmadagilar</label>
+        </div>
+        <button class="btn btn-gold w100 only-mobile" id="applyFilters">Ko'rsatish</button>
+      </aside>
+
+      <div class="products-wrap">
+        <div class="active-filters" id="activeFilters"></div>
+        <div class="grid" id="productGrid"></div>
+        <div class="empty" id="emptyState" hidden>
+          <div>🔍</div><b>Hech narsa topilmadi</b><p>Filtrlarni o'zgartirib ko'ring yoki farmatsevtdan so'rang.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Features -->
+<section class="section features">
+  <div class="container feat-grid">
+    <div class="feat"><span>🛡️</span><b>100% original</b><p>Faqat rasmiy distributorlardan, sertifikat bilan.</p></div>
+    <div class="feat"><span>❄️</span><b>Sovuq zanjir</b><p>Insulin va vaksinalar maxsus termo-sumkada.</p></div>
+    <div class="feat"><span>🔒</span><b>Maxfiylik</b><p>Buyurtmalar neytral qadoqda yetkaziladi.</p></div>
+    <div class="feat"><span>💳</span><b>Qulay to'lov</b><p>Naqd, karta, Click yoki Payme orqali.</p></div>
+  </div>
+</section>
+
+<!-- Prescription + consult -->
+<section class="section" id="rx">
+  <div class="container two-col">
+    <div class="panel dark">
+      <span class="eyebrow light">Retsept bo'yicha</span>
+      <h3>Retsept rasmini yuboring</h3>
+      <p>Shifokor retseptini suratga oling — farmatsevtimiz dorilarni yig'ib, 10 daqiqada qo'ng'iroq qiladi.</p>
+      <form id="rxForm" class="form">
+        <label class="drop" id="rxDrop">
+          <input type="file" id="rxFile" accept="image/jpeg,image/png" hidden>
+          <div class="drop-in" id="rxDropIn"><span>📷</span><b>Rasmni tanlang</b><small>JPG yoki PNG, 6 MB gacha</small></div>
+          <img id="rxPreview" alt="" hidden>
+        </label>
+        <div class="form-row">
+          <input name="name" placeholder="Ismingiz" required>
+          <input name="phone" class="phone" placeholder="+998 90 123 45 67" required>
+        </div>
+        <textarea name="comment" rows="2" placeholder="Izoh (ixtiyoriy)"></textarea>
+        <button class="btn btn-gold w100" type="submit">Retseptni yuborish</button>
+      </form>
+    </div>
+
+    <div class="panel" id="consult">
+      <span class="eyebrow">Bepul maslahat</span>
+      <h3>Farmatsevtga savol bering</h3>
+      <p>Dori tanlash, dozasi yoki o'zaro ta'siri bo'yicha mutaxassisimiz javob beradi.</p>
+      <form id="consultForm" class="form">
+        <div class="form-row">
+          <input name="name" placeholder="Ismingiz" required>
+          <input name="phone" class="phone" placeholder="+998 90 123 45 67" required>
+        </div>
+        <select name="who">
+          <option>O'zim uchun</option>
+          <option>Chaqaloq uchun (0–3)</option>
+          <option>Bola uchun (4–12)</option>
+          <option>O'smir uchun (13–17)</option>
+          <option>Keksa yoshdagi uchun (60+)</option>
+          <option>Homiladorlik davri</option>
+        </select>
+        <textarea name="question" rows="4" placeholder="Savolingiz…" required></textarea>
+        <button class="btn btn-dark w100" type="submit">Savol yuborish</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- Dose reminder + FAQ -->
+<section class="section">
+  <div class="container two-col">
+    <div class="panel soft">
+      <span class="eyebrow">Qulaylik</span>
+      <h3>⏰ Dori ichish eslatmasi</h3>
+      <p>Dorini o'z vaqtida ichishni unutmang — brauzer sizga eslatadi.</p>
+      <form id="reminderForm" class="form">
+        <div class="form-row">
+          <input name="med" placeholder="Dori nomi" required>
+          <input name="time" type="time" required>
+        </div>
+        <button class="btn btn-outline w100" type="submit">Eslatma qo'shish</button>
+      </form>
+      <ul class="reminders" id="reminderList"></ul>
+    </div>
+    <div class="panel">
+      <span class="eyebrow">FAQ</span>
+      <h3>Ko'p so'raladigan savollar</h3>
+      <div class="faq">
+        <details><summary>Yetkazib berish qancha vaqt oladi?</summary><p>Toshkent bo'ylab 60–90 daqiqa. Viloyatlarga 1–2 kun. 150 000 so'mdan yuqori buyurtmalar bepul.</p></details>
+        <details><summary>Retseptli dorilarni qanday olaman?</summary><p>Retsept rasmini yuklang yoki kuryerga asl retseptni ko'rsating. Retseptsiz bunday dorilar berilmaydi.</p></details>
+        <details><summary>Buyurtmani qanday kuzataman?</summary><p>Buyurtma raqamini (SH-XXXXXX) yuqoridagi 🚚 tugmasi orqali yoki Telegram botimizga yuboring.</p></details>
+        <details><summary>Dorini qaytarish mumkinmi?</summary><p>Qonunga ko'ra sifatli dori-darmonlar qaytarilmaydi. Nuqsonli mahsulot 24 soat ichida almashtiriladi.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container footer-in">
+    <div>
+      <a href="#" class="logo light">
+        <span class="logo-mark"><svg viewBox="0 0 32 32"><path d="M13 7h6v6h6v6h-6v6h-6v-6H7v-6h6z"/></svg></span>
+        <span class="logo-text">Shifo<em>+</em><small>premium dorixona</small></span>
+      </a>
+      <p class="muted">Litsenziya № 00000 (namuna). O'z-o'zini davolash sog'lig'ingizga zarar yetkazishi mumkin — shifokor bilan maslahatlashing.</p>
+    </div>
+    <div><h5>Katalog</h5><a href="#catalog" data-age="baby">Chaqaloqlar</a><a href="#catalog" data-age="kid">Bolalar</a><a href="#catalog" data-gender-link="female">Ayollar</a><a href="#catalog" data-gender-link="male">Erkaklar</a></div>
+    <div><h5>Xizmatlar</h5><a href="#rx">Retsept yuborish</a><a href="#consult">Farmatsevt maslahati</a><a href="#" id="trackLink">Buyurtmani kuzatish</a></div>
+    <div><h5>Aloqa</h5><a href="tel:+998712000000">+998 71 200-00-00</a><a href="#">Toshkent sh., Amir Temur ko'chasi</a><a href="#" id="tgLink">Telegram bot</a></div>
+  </div>
+  <div class="container copy">© 2026 Shifo+. Barcha huquqlar himoyalangan. · <a href="#" id="creditsLink" style="text-decoration:underline">Rasm mualliflari</a></div>
+</footer>
+
+<!-- Cart drawer -->
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="cartDrawer" aria-label="Savat">
+  <div class="drawer-head"><h3 id="drawerTitle">Savat</h3><button class="x" data-close>✕</button></div>
+  <div class="drawer-body" id="drawerBody"></div>
+  <div class="drawer-foot" id="drawerFoot"></div>
+</aside>
+
+<!-- Modal -->
+<div class="modal" id="modal" role="dialog" aria-modal="true">
+  <div class="modal-box" id="modalBox"></div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,748 @@
+[
+ {
+  "id": "p01",
+  "name": "Paratsetamol 500 mg",
+  "cat": "pain",
+  "ages": [
+   "teen",
+   "adult",
+   "senior"
+  ],
+  "gender": "all",
+  "price": 8500,
+  "old": null,
+  "form": "Tabletka, 20 dona",
+  "rx": false,
+  "stock": 120,
+  "icon": "💊",
+  "desc": "Isitma va og'riqni pasaytiruvchi vosita.",
+  "usage": "Kattalar: 1 tabletkadan kuniga 3–4 marta, kuniga 4 tabletkadan ko'p emas.",
+  "img": "img/p01.jpg"
+ },
+ {
+  "id": "p02",
+  "name": "Paratsetamol sirop bolalar uchun",
+  "cat": "pain",
+  "ages": [
+   "baby",
+   "kid"
+  ],
+  "gender": "all",
+  "price": 18900,
+  "old": 22000,
+  "form": "Sirop, 100 ml",
+  "rx": false,
+  "stock": 60,
+  "icon": "🧴",
+  "desc": "Bolalarda isitma va tish chiqishidagi og'riq uchun, qulupnay ta'mli.",
+  "usage": "Dozani bola vazniga qarab o'lchov qoshig'i bilan bering.",
+  "img": "img/p02.jpg"
+ },
+ {
+  "id": "p03",
+  "name": "Ibuprofen 400 mg",
+  "cat": "pain",
+  "ages": [
+   "teen",
+   "adult",
+   "senior"
+  ],
+  "gender": "all",
+  "price": 16500,
+  "old": null,
+  "form": "Tabletka, 20 dona",
+  "rx": false,
+  "stock": 80,
+  "icon": "💊",
+  "desc": "Yallig'lanishga qarshi, og'riq qoldiruvchi.",
+  "usage": "Ovqatdan keyin 1 tabletkadan kuniga 3 martagacha.",
+  "img": "img/p03.jpg"
+ },
+ {
+  "id": "p04",
+  "name": "Ibuprofen suspenziya (bolalar)",
+  "cat": "pain",
+  "ages": [
+   "baby",
+   "kid"
+  ],
+  "gender": "all",
+  "price": 24000,
+  "old": null,
+  "form": "Suspenziya, 100 ml",
+  "rx": false,
+  "stock": 45,
+  "icon": "🍓",
+  "desc": "3 oylikdan katta bolalar uchun isitma tushiruvchi.",
+  "usage": "Shifokor yoki yo'riqnomaga ko'ra vazn bo'yicha.",
+  "img": "img/p04.jpg"
+ },
+ {
+  "id": "p05",
+  "name": "Hayz og'rig'iga qarshi kompleks",
+  "cat": "women",
+  "ages": [
+   "teen",
+   "adult"
+  ],
+  "gender": "female",
+  "price": 32000,
+  "old": 38000,
+  "form": "Tabletka, 10 dona",
+  "rx": false,
+  "stock": 40,
+  "icon": "🌸",
+  "desc": "Hayz davridagi spazm va og'riqlarni yengillashtiradi.",
+  "usage": "Og'riq boshlanganda 1 tabletka, kuniga 3 tagacha.",
+  "img": "img/p05.jpg"
+ },
+ {
+  "id": "p06",
+  "name": "Burun tomchisi bolalar uchun",
+  "cat": "cold",
+  "ages": [
+   "baby",
+   "kid"
+  ],
+  "gender": "all",
+  "price": 14500,
+  "old": null,
+  "form": "Tomchi, 10 ml",
+  "rx": false,
+  "stock": 90,
+  "icon": "💧",
+  "desc": "Dengiz suvi asosida, burunni yumshoq tozalaydi.",
+  "usage": "Har bir burun teshigiga 1–2 tomchi, kuniga 3–4 marta.",
+  "img": "img/p06.jpg"
+ },
+ {
+  "id": "p07",
+  "name": "Tomoq uchun so'rma pastilkalar",
+  "cat": "cold",
+  "ages": [
+   "kid",
+   "teen",
+   "adult",
+   "senior"
+  ],
+  "gender": "all",
+  "price": 21000,
+  "old": null,
+  "form": "Pastilka, 24 dona",
+  "rx": false,
+  "stock": 70,
+  "icon": "🍯",
+  "desc": "Asal-limon ta'mli, tomoq og'rig'ini yumshatadi.",
+  "usage": "Har 2–3 soatda 1 pastilka so'riladi.",
+  "img": "img/p07.jpg"
+ },
+ {
+  "id": "p08",
+  "name": "Yo'tal siropi (o'simlik asosida)",
+  "cat": "cold",
+  "ages": [
+   "kid",
+   "teen",
+   "adult",
+   "senior"
+  ],
+  "gender": "all",
+  "price": 27500,
+  "old": null,
+  "form": "Sirop, 150 ml",
+  "rx": false,
+  "stock": 55,
+  "icon": "🌿",
+  "desc": "Balg'am ko'chiruvchi, chinnigul va zambil ekstrakti.",
+  "usage": "Kattalar 10 ml, bolalar 5 ml kuniga 3 marta.",
+  "img": "img/p08.jpg"
+ },
+ {
+  "id": "p09",
+  "name": "Amoksitsillin 500 mg",
+  "cat": "antibiotic",
+  "ages": [
+   "kid",
+   "teen",
+   "adult",
+   "senior"
+  ],
+  "gender": "all",
+  "price": 29000,
+  "old": null,
+  "form": "Kapsula, 16 dona",
+  "rx": true,
+  "stock": 30,
+  "icon": "🧾",
+  "desc": "Antibiotik. Faqat shifokor retsepti bilan beriladi.",
+  "usage": "Faqat shifokor ko'rsatmasi bo'yicha.",
+  "img": "img/p09.jpg"
+ },
+ {
+  "id": "p10",
+  "name": "Vitamin D3 tomchi (chaqaloq)",
+  "cat": "vitamins",
+  "ages": [
+   "baby",
+   "kid"
+  ],
+  "gender": "all",
+  "price": 42000,
+  "old": null,
+  "form": "Tomchi, 10 ml",
+  "rx": false,
+  "stock": 50,
+  "icon": "☀️",
+  "desc": "Suyak va tishlar rivojlanishi uchun.",
+  "usage": "Kuniga 1 tomchi yoki pediatr tavsiyasiga ko'ra.",
+  "img": "img/p10.jpg"
+ },
+ {
+  "id": "p11",
+  "name": "Bolalar multivitamini (chaynaladigan)",
+  "cat": "vitamins",
+  "ages": [
+   "kid"
+  ],
+  "gender": "all",
+  "price": 56000,
+  "old": 64000,
+  "form": "Marmelad, 60 dona",
+  "rx": false,
+  "stock": 65,
+  "icon": "🐻",
+  "desc": "12 ta vitamin va minerallar, mevali ta'm.",
+  "usage": "Kuniga 1–2 ta marmelad.",
+  "img": "img/p11.jpg"
+ },
+ {
+  "id": "p12",
+  "name": "O'smirlar uchun multivitamin",
+  "cat": "vitamins",
+  "ages": [
+   "teen"
+  ],
+  "gender": "all",
+  "price": 68000,
+  "old": null,
+  "form": "Tabletka, 30 dona",
+  "rx": false,
+  "stock": 35,
+  "icon": "⚡",
+  "desc": "O'qish va sport davrida energiya hamda diqqat uchun.",
+  "usage": "Kuniga 1 tabletka, ovqat bilan.",
+  "img": "img/p12.jpg"
+ },
+ {
+  "id": "p13",
+  "name": "Ayollar uchun multivitamin",
+  "cat": "women",
+  "ages": [
+   "teen",
+   "adult"
+  ],
+  "gender": "female",
+  "price": 89000,
+  "old": 99000,
+  "form": "Tabletka, 60 dona",
+  "rx": false,
+  "stock": 40,
+  "icon": "👩",
+  "desc": "Temir, foliy kislota va biotin bilan — soch, teri, energiya.",
+  "usage": "Kuniga 1 tabletka nonushta bilan.",
+  "img": "img/p13.jpg"
+ },
+ {
+  "id": "p14",
+  "name": "Homiladorlar uchun vitamin kompleks",
+  "cat": "women",
+  "ages": [
+   "adult"
+  ],
+  "gender": "female",
+  "price": 115000,
+  "old": null,
+  "form": "Kapsula, 30 dona",
+  "rx": false,
+  "stock": 25,
+  "icon": "🤰",
+  "desc": "Foliy kislota, yod, omega-3 — homiladorlik va emizish davri uchun.",
+  "usage": "Kuniga 1 kapsula, shifokor bilan maslahatlashing.",
+  "img": "img/p14.jpg"
+ },
+ {
+  "id": "p15",
+  "name": "Erkaklar uchun multivitamin",
+  "cat": "men",
+  "ages": [
+   "adult"
+  ],
+  "gender": "male",
+  "price": 92000,
+  "old": null,
+  "form": "Tabletka, 60 dona",
+  "rx": false,
+  "stock": 38,
+  "icon": "👨",
+  "desc": "Rux, selen, magniy — energiya va immunitet uchun.",
+  "usage": "Kuniga 1 tabletka ovqat bilan.",
+  "img": "img/p15.jpg"
+ },
+ {
+  "id": "p16",
+  "name": "Prostata salomatligi kompleksi",
+  "cat": "men",
+  "ages": [
+   "adult",
+   "senior"
+  ],
+  "gender": "male",
+  "price": 128000,
+  "old": 145000,
+  "form": "Kapsula, 30 dona",
+  "rx": false,
+  "stock": 22,
+  "icon": "🛡️",
+  "desc": "Saw palmetto va rux asosidagi biologik faol qo'shimcha.",
+  "usage": "Kuniga 1 kapsula, kursi 1 oy.",
+  "img": "img/p16.jpg"
+ },
+ {
+  "id": "p17",
+  "name": "50+ vitaminlar (keksalar uchun)",
+  "cat": "vitamins",
+  "ages": [
+   "senior"
+  ],
+  "gender": "all",
+  "price": 98000,
+  "old": null,
+  "form": "Tabletka, 30 dona",
+  "rx": false,
+  "stock": 30,
+  "icon": "🌿",
+  "desc": "Yurak, ko'z va suyaklar uchun maxsus kompleks.",
+  "usage": "Kuniga 1 tabletka.",
+  "img": "img/p17.jpg"
+ },
+ {
+  "id": "p18",
+  "name": "Kalsiy + D3",
+  "cat": "vitamins",
+  "ages": [
+   "teen",
+   "adult",
+   "senior"
+  ],
+  "gender": "all",
+  "price": 48000,
+  "old": null,
+  "form": "Tabletka, 60 dona",
+  "rx": false,
+  "stock": 60,
+  "icon": "🦴",
+  "desc": "Suyak mustahkamligi, osteoporoz profilaktikasi.",
+  "usage": "Kuniga 1–2 tabletka.",
+  "img": "img/p18.jpg"
+ },
+ {
+  "id": "p19",
+  "name": "Omega-3 baliq yog'i",
+  "cat": "vitamins",
+  "ages": [
+   "kid",
+   "teen",
+   "adult",
+   "senior"
+  ],
+  "gender": "all",
+  "price": 76000,
+  "old": 85000,
+  "form": "Kapsula, 90 dona",
+  "rx": false,
+  "stock": 48,
+  "icon": "🐟",
+  "desc": "Yurak, miya va ko'z salomatligi uchun.",
+  "usage": "Kattalar kuniga 2 kapsula.",
+  "img": "img/p19.jpg"
+ },
+ {
+  "id": "p20",
+  "name": "Tonometr (avtomatik)",
+  "cat": "devices",
+  "ages": [
+   "adult",
+   "senior"
+  ],
+  "gender": "all",
+  "price": 389000,
+  "old": 450000,
+  "form": "Qurilma",
+  "rx": false,
+  "stock": 15,
+  "icon": "🩺",
+  "desc": "Qon bosimi va pulsni yuqori aniqlikda o'lchaydi, xotira 2×60.",
+  "usage": "Yo'riqnomaga ko'ra.",
+  "img": "img/p20.jpg"
+ },
+ {
+  "id": "p21",
+  "name": "Raqamli termometr",
+  "cat": "devices",
+  "ages": [
+   "baby",
+   "kid",
+   "teen",
+   "adult",
+   "senior"
+  ],
+  "gender": "all",
+  "price": 35000,
+  "old": null,
+  "form": "Qurilma",
+  "rx": false,
+  "stock": 80,
+  "icon": "🌡️",
+  "desc": "10 soniyada o'lchaydi, egiluvchan uchli.",
+  "usage": "Qo'ltiq ostida yoki og'izda.",
+  "img": "img/p21.jpg"
+ },
+ {
+  "id": "p22",
+  "name": "Glyukometr + 50 test-chiziq",
+  "cat": "devices",
+  "ages": [
+   "adult",
+   "senior"
+  ],
+  "gender": "all",
+  "price": 265000,
+  "old": null,
+  "form": "Qurilma",
+  "rx": false,
+  "stock": 12,
+  "icon": "🩸",
+  "desc": "Qondagi qand miqdorini 5 soniyada aniqlaydi.",
+  "usage": "Yo'riqnomaga ko'ra.",
+  "img": "img/p22.jpg"
+ },
+ {
+  "id": "p23",
+  "name": "Ingalyator-nebulayzer",
+  "cat": "devices",
+  "ages": [
+   "baby",
+   "kid",
+   "teen",
+   "adult",
+   "senior"
+  ],
+  "gender": "all",
+  "price": 520000,
+  "old": 590000,
+  "form": "Qurilma",
+  "rx": false,
+  "stock": 0,
+  "icon": "🌬️",
+  "desc": "Kompressorli nebulayzer — bolalar va kattalar uchun niqoblar bilan.",
+  "usage": "Shifokor ko'rsatmasi bo'yicha.",
+  "img": "img/p23.jpg"
+ },
+ {
+  "id": "p24",
+  "name": "Chaqaloq kremi (taglik ostiga)",
+  "cat": "baby",
+  "ages": [
+   "baby"
+  ],
+  "gender": "all",
+  "price": 31000,
+  "old": null,
+  "form": "Krem, 75 ml",
+  "rx": false,
+  "stock": 70,
+  "icon": "👶",
+  "desc": "Pantenol va rux bilan, qizarishdan himoya qiladi.",
+  "usage": "Har taglik almashtirishda yupqa qatlam.",
+  "img": "img/p24.jpg"
+ },
+ {
+  "id": "p25",
+  "name": "Kolikaga qarshi tomchilar",
+  "cat": "baby",
+  "ages": [
+   "baby"
+  ],
+  "gender": "all",
+  "price": 39500,
+  "old": null,
+  "form": "Tomchi, 30 ml",
+  "rx": false,
+  "stock": 40,
+  "icon": "🍼",
+  "desc": "Chaqaloqlarda gaz va qorin og'rig'ini yengillashtiradi.",
+  "usage": "Har ovqatlanishdan oldin 5–10 tomchi.",
+  "img": "img/p25.jpg"
+ },
+ {
+  "id": "p26",
+  "name": "Tish chiqishi uchun gel",
+  "cat": "baby",
+  "ages": [
+   "baby"
+  ],
+  "gender": "all",
+  "price": 28000,
+  "old": null,
+  "form": "Gel, 15 ml",
+  "rx": false,
+  "stock": 35,
+  "icon": "🦷",
+  "desc": "Milk og'rig'ini sovutib, tinchlantiradi.",
+  "usage": "Kuniga 3 martagacha milkka surtiladi.",
+  "img": "img/p26.jpg"
+ },
+ {
+  "id": "p27",
+  "name": "Gigiyenik intim gel (ayollar)",
+  "cat": "women",
+  "ages": [
+   "teen",
+   "adult",
+   "senior"
+  ],
+  "gender": "female",
+  "price": 36000,
+  "old": null,
+  "form": "Gel, 250 ml",
+  "rx": false,
+  "stock": 55,
+  "icon": "🌷",
+  "desc": "pH-balansli, sut kislotali yumshoq gel.",
+  "usage": "Kundalik gigiyena uchun.",
+  "img": "img/p27.jpg"
+ },
+ {
+  "id": "p28",
+  "name": "Soqoldan keyingi balzam",
+  "cat": "men",
+  "ages": [
+   "teen",
+   "adult",
+   "senior"
+  ],
+  "gender": "male",
+  "price": 42000,
+  "old": null,
+  "form": "Balzam, 100 ml",
+  "rx": false,
+  "stock": 30,
+  "icon": "🧔",
+  "desc": "Allantoin bilan — qizarish va achishishni tinchlantiradi.",
+  "usage": "Soqoldan keyin yuzga surtiladi.",
+  "img": "img/p28.jpg"
+ },
+ {
+  "id": "p29",
+  "name": "Akne (husnbuzar)ga qarshi gel",
+  "cat": "skin",
+  "ages": [
+   "teen",
+   "adult"
+  ],
+  "gender": "all",
+  "price": 47000,
+  "old": 52000,
+  "form": "Gel, 30 g",
+  "rx": false,
+  "stock": 44,
+  "icon": "✨",
+  "desc": "Salitsil kislota va choy daraxti yog'i bilan.",
+  "usage": "Kuniga 2 marta toza teriga.",
+  "img": "img/p29.jpg"
+ },
+ {
+  "id": "p30",
+  "name": "Quyoshdan himoya kremi SPF 50",
+  "cat": "skin",
+  "ages": [
+   "kid",
+   "teen",
+   "adult",
+   "senior"
+  ],
+  "gender": "all",
+  "price": 95000,
+  "old": null,
+  "form": "Krem, 50 ml",
+  "rx": false,
+  "stock": 28,
+  "icon": "🧴",
+  "desc": "Yuqori himoya, sezgir teri uchun.",
+  "usage": "Quyoshga chiqishdan 20 daqiqa oldin.",
+  "img": "img/p30.jpg"
+ },
+ {
+  "id": "p31",
+  "name": "Allergiyaga qarshi tabletka",
+  "cat": "allergy",
+  "ages": [
+   "kid",
+   "teen",
+   "adult",
+   "senior"
+  ],
+  "gender": "all",
+  "price": 19500,
+  "old": null,
+  "form": "Tabletka, 10 dona",
+  "rx": false,
+  "stock": 75,
+  "icon": "🤧",
+  "desc": "Uyqu keltirmaydigan antigistamin vosita.",
+  "usage": "Kattalar kuniga 1 tabletka.",
+  "img": "img/p31.jpg"
+ },
+ {
+  "id": "p32",
+  "name": "Allergiyaga qarshi sirop (bolalar)",
+  "cat": "allergy",
+  "ages": [
+   "baby",
+   "kid"
+  ],
+  "gender": "all",
+  "price": 26000,
+  "old": null,
+  "form": "Sirop, 60 ml",
+  "rx": false,
+  "stock": 40,
+  "icon": "🌼",
+  "desc": "2 yoshdan katta bolalar uchun.",
+  "usage": "Yoshga ko'ra 2.5–5 ml kuniga 1 marta.",
+  "img": "img/p32.jpg"
+ },
+ {
+  "id": "p33",
+  "name": "Oshqozon uchun suspenziya",
+  "cat": "stomach",
+  "ages": [
+   "teen",
+   "adult",
+   "senior"
+  ],
+  "gender": "all",
+  "price": 33000,
+  "old": null,
+  "form": "Suspenziya, 200 ml",
+  "rx": false,
+  "stock": 50,
+  "icon": "🫃",
+  "desc": "Jig'ildon qaynashi va og'irlikni tez yo'qotadi.",
+  "usage": "Ovqatdan keyin 10 ml.",
+  "img": "img/p33.jpg"
+ },
+ {
+  "id": "p34",
+  "name": "Probiotik kapsula",
+  "cat": "stomach",
+  "ages": [
+   "kid",
+   "teen",
+   "adult",
+   "senior"
+  ],
+  "gender": "all",
+  "price": 64000,
+  "old": 72000,
+  "form": "Kapsula, 20 dona",
+  "rx": false,
+  "stock": 45,
+  "icon": "🦠",
+  "desc": "Ichak mikroflorasini tiklaydi, antibiotikdan keyin.",
+  "usage": "Kuniga 1–2 kapsula.",
+  "img": "img/p34.jpg"
+ },
+ {
+  "id": "p35",
+  "name": "Rehidratatsiya kukuni",
+  "cat": "stomach",
+  "ages": [
+   "baby",
+   "kid",
+   "teen",
+   "adult",
+   "senior"
+  ],
+  "gender": "all",
+  "price": 12000,
+  "old": null,
+  "form": "Kukun, 10 paket",
+  "rx": false,
+  "stock": 100,
+  "icon": "🥤",
+  "desc": "Diareya va issiqlikda suyuqlik yo'qotishni tiklaydi.",
+  "usage": "1 paket 200 ml suvda eritiladi.",
+  "img": "img/p35.jpg"
+ },
+ {
+  "id": "p36",
+  "name": "Qon bosimi uchun dori (Amlodipin)",
+  "cat": "heart",
+  "ages": [
+   "adult",
+   "senior"
+  ],
+  "gender": "all",
+  "price": 23000,
+  "old": null,
+  "form": "Tabletka, 30 dona",
+  "rx": true,
+  "stock": 25,
+  "icon": "❤️",
+  "desc": "Gipertoniya davolash uchun. Retsept bilan.",
+  "usage": "Faqat shifokor ko'rsatmasi bo'yicha.",
+  "img": "img/p36.jpg"
+ },
+ {
+  "id": "p37",
+  "name": "Magniy B6",
+  "cat": "heart",
+  "ages": [
+   "teen",
+   "adult",
+   "senior"
+  ],
+  "gender": "all",
+  "price": 45000,
+  "old": null,
+  "form": "Tabletka, 50 dona",
+  "rx": false,
+  "stock": 60,
+  "icon": "🔋",
+  "desc": "Charchoq, stress va mushak tortishishiga qarshi.",
+  "usage": "Kuniga 2 tabletkadan 2–3 marta.",
+  "img": "img/p37.jpg"
+ },
+ {
+  "id": "p38",
+  "name": "Ko'z tomchisi (namlovchi)",
+  "cat": "eye",
+  "ages": [
+   "kid",
+   "teen",
+   "adult",
+   "senior"
+  ],
+  "gender": "all",
+  "price": 38000,
+  "old": null,
+  "form": "Tomchi, 10 ml",
+  "rx": false,
+  "stock": 50,
+  "icon": "👁️",
+  "desc": "Kompyuterda ishlaganda ko'z quruqligi uchun.",
+  "usage": "Har ko'zga 1 tomchi, kuniga 3–4 marta.",
+  "img": "img/p38.jpg"
+ }
+]
